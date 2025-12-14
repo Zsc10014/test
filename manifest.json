@@ -1,0 +1,16 @@
+{
+  "name": "Dreamy 2048",
+  "short_name": "2048",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#818cf8",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/566/566320.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
